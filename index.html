@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git Basics Practice</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 40px;
+        }
+        .container{
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 400px;
+            margin: auto;
+        }
+        h1{
+            color: #333;
+        }
+        button{
+            padding: 10px 20px;
+            border: none;
+            background: #007BFF;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover{
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Git Basics Project</h1>
+    <p>This is a simple HTML page for practicing Git workflow.</p>
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message"></p>
+</div>
+
+<script>
+function showMessage(){
+    document.getElementById("message").innerHTML = "Hello! Git is working correctly.";
+}
+</script>
+
+</body>
+</html>
